@@ -1,0 +1,15 @@
+langchain
+langgraph
+langchain-google-genai
+langchain-community
+chromadb
+pypdf
+docx2txt
+python-docx
+openpyxl
+pymupdf4llm
+pydantic
+python-dotenv
+rich
+streamlit
+rank_bm25

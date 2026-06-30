@@ -1,0 +1,53 @@
+{
+  "tender_title": "IIIT Quotation Requirements",
+  "compliance_matrix": [
+    {
+      "clause_number": "Page 4, General",
+      "requirement_text": "LED walls shall maintain uniform brightness, Colour accuracy, and resolution.",
+      "compliance_status": "Compliant",
+      "gap_analysis": null,
+      "risk_level": "High",
+      "mitigation_recommendation": null
+    },
+    {
+      "clause_number": "Page 4, General",
+      "requirement_text": "Any dead panel, flicker, processor, or controller failure shall be replaced immediately on site.",
+      "compliance_status": "Compliant",
+      "gap_analysis": null,
+      "risk_level": "High",
+      "mitigation_recommendation": null
+    },
+    {
+      "clause_number": "Page 4, General",
+      "requirement_text": "Adequate backup panels and processors are mandatory.",
+      "compliance_status": "Compliant",
+      "gap_analysis": null,
+      "risk_level": "High",
+      "mitigation_recommendation": null
+    },
+    {
+      "clause_number": "Page 4, Point 5",
+      "requirement_text": "Quantity of items / size of items may be increased and/or decreased as per actual requirement.",
+      "compliance_status": "Compliant",
+      "gap_analysis": null,
+      "risk_level": "Medium",
+      "mitigation_recommendation": null
+    },
+    {
+      "clause_number": "Page 4, Point 6",
+      "requirement_text": "All the structured materials are to be dismantled and fully removed within 2 Days after the Event.",
+      "compliance_status": "Compliant",
+      "gap_analysis": null,
+      "risk_level": "High",
+      "mitigation_recommendation": null
+    },
+    {
+      "clause_number": "Page 4, Point 7",
+      "requirement_text": "The decision of the Institute shall be final and binding in all technical, operational, and commercial matters.",
+      "compliance_status": "Compliant",
+      "gap_analysis": null,
+      "risk_level": "High",
+      "mitigation_recommendation": null
+    }
+  ]
+}

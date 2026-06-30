@@ -1,0 +1,21 @@
+# Environment files
+.env
+
+# Local Databases and Caches
+data/
+**/__pycache__/
+*.pyc
+
+# Local system caches
+.cache/
+.gemini/
+
+# IDE files
+.vscode/
+.idea/
+.project
+.pydevproject
+
+# OS files
+Thumbs.db
+Desktop.ini

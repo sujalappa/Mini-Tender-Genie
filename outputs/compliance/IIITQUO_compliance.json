@@ -1,0 +1,85 @@
+{
+  "tender_title": "IIIT Quotation for Event Services",
+  "compliance_matrix": [
+    {
+      "clause_number": "Snippet 1",
+      "requirement_text": "LED walls shall maintain uniform brightness, Colour accuracy, and resolution.",
+      "compliance_status": "Clarification Needed",
+      "gap_analysis": "Bidder needs to confirm the technical specifications and performance guarantees of their LED walls to ensure they meet these standards consistently throughout the event.",
+      "risk_level": "Medium",
+      "mitigation_recommendation": "Provide technical data sheets for proposed LED wall models, including specifications for brightness uniformity, color accuracy (e.g., color gamut, calibration reports), and native resolution. Detail calibration procedures."
+    },
+    {
+      "clause_number": "Snippet 1",
+      "requirement_text": "Any dead panel, flicker, processor, or controller failure shall be replaced immediately on site.",
+      "compliance_status": "Clarification Needed",
+      "gap_analysis": "Bidder needs to confirm their on-site support capabilities, availability of spare parts, and guaranteed response time for immediate replacement of faulty components.",
+      "risk_level": "High",
+      "mitigation_recommendation": "Detail on-site technical support team structure, inventory of spare parts (panels, processors, controllers) to be kept on-site, and guaranteed response/resolution times."
+    },
+    {
+      "clause_number": "Snippet 1",
+      "requirement_text": "Adequate backup panels and processors are mandatory.",
+      "compliance_status": "Clarification Needed",
+      "gap_analysis": "Bidder needs to specify the quantity and type of backup panels and processors they will provide to ensure adequacy for the scale of the event.",
+      "risk_level": "High",
+      "mitigation_recommendation": "Quantify the number of backup LED panels and processors that will be available on-site, relative to the total installed quantity. Confirm these backups are pre-tested and ready for immediate deployment."
+    },
+    {
+      "clause_number": "5",
+      "requirement_text": "Quantity of items / size of items may be increased and/or decreased as per actual requirement.",
+      "compliance_status": "Clarification Needed",
+      "gap_analysis": "Bidder needs to confirm their flexibility and capacity to adjust quantities and sizes of items, including potential lead times and cost implications for such changes.",
+      "risk_level": "Medium",
+      "mitigation_recommendation": "Outline the process for handling quantity/size adjustments, including maximum percentage of increase/decrease that can be accommodated, notice periods required, and how pricing for such changes will be handled."
+    },
+    {
+      "clause_number": "6",
+      "requirement_text": "All the structured materials are to be dismantled and fully removed within 2 Days after the Event.",
+      "compliance_status": "Clarification Needed",
+      "gap_analysis": "Bidder needs to confirm their ability to complete dismantling and removal within the strict 2-day timeframe, including logistics, manpower, and transportation.",
+      "risk_level": "High",
+      "mitigation_recommendation": "Provide a detailed post-event dismantling and removal plan, including estimated timelines, number of personnel, equipment to be used, and transportation logistics to ensure completion within 2 days."
+    },
+    {
+      "clause_number": "7",
+      "requirement_text": "The decision of the Institute shall be final and binding in all technical, operational, and commercial matters.",
+      "compliance_status": "Compliant",
+      "gap_analysis": null,
+      "risk_level": "Low",
+      "mitigation_recommendation": "Acknowledge and explicitly accept this clause in the proposal."
+    },
+    {
+      "clause_number": "Snippet 5",
+      "requirement_text": "Bidder shall ensure structural stability, load safety, proper bracing, and secure access.",
+      "compliance_status": "Clarification Needed",
+      "gap_analysis": "Bidder needs to provide details on their structural engineering expertise, safety protocols, and methods for ensuring stability, load safety, bracing, and secure access for all installations.",
+      "risk_level": "High",
+      "mitigation_recommendation": "Submit a detailed safety plan, including structural calculations, certifications of materials, qualifications of rigging personnel, and site-specific risk assessments. Detail procedures for bracing and access control."
+    },
+    {
+      "clause_number": "Snippet 5",
+      "requirement_text": "Any instability, deformation, or damage shall be rectified immediately at Bidder cost.",
+      "compliance_status": "Clarification Needed",
+      "gap_analysis": "Bidder needs to confirm acceptance of full responsibility for rectification costs and demonstrate immediate response capabilities for structural issues.",
+      "risk_level": "High",
+      "mitigation_recommendation": "Explicitly confirm acceptance of this clause. Detail emergency response procedures and availability of resources (personnel, equipment, materials) for immediate rectification of structural issues."
+    },
+    {
+      "clause_number": "Snippet 5",
+      "requirement_text": "Damage to venue infrastructure shall be restored by the Bidder.",
+      "compliance_status": "Clarification Needed",
+      "gap_analysis": "Bidder needs to confirm acceptance of full responsibility for restoring any damage caused to venue infrastructure and outline their process for assessment and restoration.",
+      "risk_level": "Medium",
+      "mitigation_recommendation": "Explicitly confirm acceptance of this clause. Outline the process for documenting venue condition before and after the event, and the proposed method for restoring any damage."
+    },
+    {
+      "clause_number": "12",
+      "requirement_text": "All truss systems shall be installed using safe and professional rigging practices. Bidder shall be fully responsible for collapse, misalignment, or safety hazards.",
+      "compliance_status": "Clarification Needed",
+      "gap_analysis": "Bidder needs to provide evidence of adherence to industry-standard safe and professional rigging practices, certifications of rigging personnel, and explicit acceptance of full responsibility for any incidents related to truss systems.",
+      "risk_level": "High",
+      "mitigation_recommendation": "Provide certifications for all rigging personnel (e.g., ETCP, industry-recognized standards). Detail rigging plans, load calculations, and safety protocols. Explicitly confirm acceptance of full responsibility and liability for any collapse, misalignment, or safety hazards."
+    }
+  ]
+}
